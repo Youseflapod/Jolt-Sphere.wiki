@@ -1,4 +1,2 @@
 # Welcome to the Jolt-Sphere wiki!
-Please don't steal our code ;(
-
-If you want any actual information, sorry...
+This is an in development game, you can use our code as an example to work with for now, but the license states that you are not allowed to monetize this game with out our permission
